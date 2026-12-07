@@ -16,6 +16,7 @@ const commentModerationRoutes = require("./routes/commentModeration.routes");
 const videoRoutes = require("./routes/video.routes");
 const bookmarkRoutes = require("./routes/bookmark.routes");
 const readingListRoutes = require("./routes/readingList.routes");
+const followRoutes = require("./routes/follow.routes");
 
 const {
   notFound,
@@ -51,6 +52,7 @@ app.use("/api/v1/comment-moderation", commentModerationRoutes);
 app.use("/api/v1/videos", videoRoutes);
 app.use("/api/v1/bookmarks", bookmarkRoutes);
 app.use("/api/v1/reading-lists", readingListRoutes);
+app.use("/api/v1/follows", followRoutes);
 
 app.use(notFound);
 app.use(errorHandler);

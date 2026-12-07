@@ -1,4 +1,3 @@
-
 const mongoose = require("mongoose");
 const Bookmark = require("../models/bookmark.model");
 const Article = require("../models/article.model");
